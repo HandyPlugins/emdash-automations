@@ -73,7 +73,7 @@ jobs:
           subject-path: ${{ steps.prepare.outputs.bundle-file }}
 
       - name: "Publish plugin"
-        uses: emdash-cms/emdash/apps/release-action@2940ab9ddba8e3f56104ce49753a05f28e864bef
+        uses: emdash-cms/emdash/apps/release-action@790e2c43251a8958b05f34f4044cfb422d435e80
         with:
           service-url: https://releases.emdashcms.com
           publisher-did: ${{ steps.prepare.outputs.publisher-did }}
