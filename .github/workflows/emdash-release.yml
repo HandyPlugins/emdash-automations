@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
 
       - name: "Set up Node.js"
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version-file: .nvmrc
           package-manager-cache: false
@@ -73,7 +73,7 @@ jobs:
           subject-path: ${{ steps.prepare.outputs.bundle-file }}
 
       - name: "Publish plugin"
-        uses: emdash-cms/emdash/apps/release-action@790e2c43251a8958b05f34f4044cfb422d435e80
+        uses: emdash-cms/emdash/apps/release-action@510a0c13bae162b2b9d379a23542c8d35fe1f54c
         with:
           service-url: https://releases.emdashcms.com
           publisher-did: ${{ steps.prepare.outputs.publisher-did }}
